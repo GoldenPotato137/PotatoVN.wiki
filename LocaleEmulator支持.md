@@ -1,28 +1,24 @@
 *临时教程，后续会有更人性化的方式*
 # 方案一
 ## STEP1
-* 找到你的LE目录
-<img width="845" alt="image" src="https://github.com/GoldenPotato137/PotatoVN/assets/41829668/cabf71e4-4502-4348-9bb5-d7ddeb6a1355">
+* 选择游戏exe文件，选择LE菜单中的`修改此程序配置`
 
-* 复制LEProc.exe的完整路径（LE目录+LEProc.exe）比如说：D:\Software\LocaleEmulator\LEProc.exe
+<img width="874" alt="image" src="https://github.com/GoldenPotato137/PotatoVN/assets/41829668/3e09935a-5c49-4b5e-8ac8-156eb42b4dc5">
+
+* 点击建立快捷方式
+
+<img width="247" alt="image" src="https://github.com/GoldenPotato137/PotatoVN/assets/41829668/a74e3dfa-a032-4ff8-9dba-58a1a3b12327">
+
+* 快捷方式会生成在桌面上，把它剪切到游戏文件夹
+
+<img width="703" alt="image" src="https://github.com/GoldenPotato137/PotatoVN/assets/41829668/3153f611-4dab-4fa9-b82a-fb9955fd3fba">
+
 
 ## STEP2
-* 右键游戏复制，并在相同的文件夹粘贴游戏exe的快捷方式
-<img width="189" alt="image" src="https://github.com/GoldenPotato137/PotatoVN/assets/41829668/299cdf4b-a3ca-4992-a8c3-4a75756a3606">
-
-* 右键快捷方式->属性
-<img width="969" alt="image" src="https://github.com/GoldenPotato137/PotatoVN/assets/41829668/67c88e1c-e466-45bc-8838-f3cdc700546e">
-
-* 编辑目标：在已有的东西的前面加个空格，并加入第一步找到的LEProc.Exe完整路径（**用括号包起来**）
-
-举个例子: `"D:\Software\LocaleEmulator\LEProc.exe" "E:\GalGame\あま恋シロップス ～恥じらう恋心でシたくなる甘神様の恋祭り～\あま恋シロップス.exe"`
-
-<img width="329" alt="image" src="https://github.com/GoldenPotato137/PotatoVN/assets/41829668/ceeff1ef-b0a4-4cb2-89b5-72a57f9ad801">
-
-## STEP3
 * 回到软件，选择对应的游戏，右键开始游戏来清空之前的可运行文件选择，并选择快捷方式来启动游戏
 
-<img width="970" alt="image" src="https://github.com/GoldenPotato137/PotatoVN/assets/41829668/6293d97e-023a-44ee-86c2-5a56b1473a76">
+<img width="671" alt="image" src="https://github.com/GoldenPotato137/PotatoVN/assets/41829668/6977a052-8b44-43a4-8ff0-c7a9e9de2bc1">
+
 
 * 搞好啦，撒花~
 
